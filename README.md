@@ -277,12 +277,12 @@ in [docs/pitch.md](docs/pitch.md).
 
 ## Team
 
-| Name | Role |
-|---|---|
-| Kashish Charaya | Team lead |
-| Ayush Kumar | |
-| Madhuri Gade | |
-| Sofia Ivanova | |
+| Name |
+|---|
+| Kashish Charaya |
+| Ayush Kumar |
+| Madhuri Gade |
+| Sofia Ivanova |
 
 ## License
 
